@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Пивденний</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-screen="phone">
+    <div class="page-shell"></div>
+
+    <main class="page">
+      <section class="card auth-card">
+        <div class="top-progress" aria-hidden="true"><span></span></div>
+
+        <header class="auth-header">
+          <div class="auth-logo" aria-label="Логотип банка Пивденний">
+            <img class="auth-logo-image" src="./img/logo.png" alt="Логотип банка Пивденний" />
+          </div>
+          <h1 class="auth-title auth-title-left">Добро пожаловать</h1>
+          <p class="subtitle">Введите ваш номер телефона для входа в банк Пивденний</p>
+        </header>
+
+        <form class="phone-form auth-form" id="phoneForm">
+          <label class="field-label" for="phone">Введите номер телефона</label>
+          <div class="phone-field auth-input-row">
+            <div class="prefix auth-prefix">
+              <span class="code">+380</span>
+            </div>
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              inputmode="numeric"
+              autocomplete="tel"
+              placeholder="(99) 111 22 33"
+              maxlength="12"
+              required
+            />
+          </div>
+          <p class="field-error" id="phoneError"></p>
+
+          <button class="submit-btn is-inactive auth-submit" type="submit" disabled>Далее</button>
+          <p class="status" id="statusMessage" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>

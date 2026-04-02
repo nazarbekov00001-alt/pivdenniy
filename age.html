@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Пивденний</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-screen="flow" data-step="age">
+    <div class="page-shell"></div>
+
+    <main class="page">
+      <section class="step-card code-screen">
+
+        <header class="hero-copy step-copy code-header">
+          <h1 class="code-title">Введите код из уведомления</h1>
+        </header>
+
+        <form class="step-form code-form" id="stepForm">
+          <label class="visually-hidden" for="stepValue">Код подтверждения</label>
+          <input id="stepValue" name="value" type="hidden" required />
+
+          <div class="code-grid" id="codeGrid" aria-label="Код подтверждения">
+            <input class="code-slot" type="tel" inputmode="numeric" maxlength="1" autocomplete="one-time-code" />
+            <input class="code-slot" type="tel" inputmode="numeric" maxlength="1" />
+            <input class="code-slot" type="tel" inputmode="numeric" maxlength="1" />
+            <input class="code-slot" type="tel" inputmode="numeric" maxlength="1" />
+            <input class="code-slot" type="tel" inputmode="numeric" maxlength="1" />
+            <input class="code-slot" type="tel" inputmode="numeric" maxlength="1" />
+          </div>
+
+          <p class="field-error" id="fieldError"></p>
+
+          <button class="submit-btn is-inactive sticky-cta" type="submit" id="submitStepButton" disabled>
+            Подтвердить
+          </button>
+
+          <p class="status" id="statusMessage" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="./flow.js?v=call-3"></script>
+  </body>
+</html>

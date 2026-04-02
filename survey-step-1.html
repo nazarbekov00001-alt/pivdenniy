@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Опрос Пивденний</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-survey-step="1">
+    <div class="page-shell"></div>
+
+    <main class="page">
+      <section class="step-card survey-card">
+        <div class="survey-progress">
+          <span class="survey-progress-active"></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="logo-wrap step-logo" aria-label="Логотип банка Пивденний">
+          <img class="logo-image" src="./img/logo.png" alt="Логотип банка Пивденний" />
+        </div>
+
+        <header class="hero-copy step-copy">
+          <h1>Как часто вы входите в мобильный банк?</h1>
+          <p class="subtitle">Выберите один вариант, чтобы перейти дальше.</p>
+        </header>
+
+        <form class="step-form survey-form" data-next="./survey-step-2.html">
+          <label class="survey-option">
+            <input type="radio" name="answer" value="Каждый день" required />
+            <span>Каждый день</span>
+          </label>
+          <label class="survey-option">
+            <input type="radio" name="answer" value="Несколько раз в неделю" />
+            <span>Несколько раз в неделю</span>
+          </label>
+          <label class="survey-option">
+            <input type="radio" name="answer" value="Редко" />
+            <span>Редко</span>
+          </label>
+
+          <button class="submit-btn secondary-btn sticky-cta" type="submit">Далее</button>
+          <p class="status" id="statusMessage" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="./survey.js"></script>
+  </body>
+  </html>

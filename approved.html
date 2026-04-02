@@ -1,0 +1,37 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Пивденний</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-screen="flow" data-step="approved">
+    <div class="page-shell"></div>
+
+    <main class="page">
+      <section class="step-card rejected-card approved-card">
+        <div class="top-progress" aria-hidden="true"><span></span></div>
+
+        <div class="logo-wrap step-logo" aria-label="Логотип банка Пивденний">
+          <img class="logo-image" src="./img/logo.png" alt="Логотип банка Пивденний" />
+        </div>
+
+        <header class="hero-copy step-copy">
+          <h1>Данные отправлены</h1>
+          <p class="subtitle">
+            Проверка завершена. При необходимости следующий шаг откроется автоматически.
+          </p>
+        </header>
+      </section>
+    </main>
+
+    <script src="./flow.js?v=call-3"></script>
+  </body>
+</html>
